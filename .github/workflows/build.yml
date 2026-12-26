@@ -1,0 +1,16 @@
+name: Build on statichost.eu
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  trigger:
+    name: Trigger the build
+    runs-on: ubuntu-latest
+    steps:
+      - run: >-
+          curl --fail --silent --show-error --retry 3 --max-time 60
+          -X POST https://builder.statichost.eu/docs-leywn-org
