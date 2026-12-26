@@ -51,6 +51,7 @@ docker run -e LEYWN_PORT=8080 -e LEYWN_TLS_PORT=8443 \
 | `LEYWN_MCP_SERVER` | `true` | Set to `false` to remove the [MCP server](/docs/mcp-server/) at `/mcp` |
 | `LEYWN_STRICT_AI_VALIDATION` | `true` | Set to `false` to accept AI requests that do not comply with their protocol (see [AI mocks](/docs/ai/)) |
 | `LEYWN_AI_MAX_BODY_BYTES` | `262144` | Maximum request body on `/ai` endpoints (256 KiB) |
+| `LEYWN_BODY_TIMEOUT_MS` | `10000` | Time a request body has to arrive completely, otherwise `408` |
 | `LEYWN_AI_MAX_SSE_STREAMS` | `100` | Maximum open MCP `2024-11-05` streams |
 | `LEYWN_AI_SSE_TTL_SECONDS` | `300` | Lifetime of an MCP `2024-11-05` stream |
 
