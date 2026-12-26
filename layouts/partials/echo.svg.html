@@ -1,0 +1,90 @@
+<svg class="echo-art" viewBox="0 0 800 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="echo-title echo-desc" font-family="system-ui, sans-serif">
+  <title id="echo-title">How Leywn answers</title>
+  <desc id="echo-desc">Requests from clients, gateways and agents travel to Leywn, which ripples like an echo and sends back HTTP responses, mock data and AI replies.</desc>
+  <defs>
+    <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="0.5" stop-color="#4A90E2"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#fff5ff"/><stop offset="0.35" stop-color="#d9a8ff"/><stop offset="1" stop-color="#6C5CE7" stop-opacity="0"/></radialGradient>
+    <clipPath id="above"><rect x="300" y="90" width="200" height="112"/></clipPath>
+  </defs>
+  <path id="req0" d="M 204 87 C 270 87, 270 180, 338 180" fill="none" stroke="#2c3766" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="req1" d="M 204 190 C 270 190, 270 190, 338 190" fill="none" stroke="#2c3766" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="req2" d="M 204 293 C 270 293, 270 200, 338 200" fill="none" stroke="#2c3766" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="res0" d="M 462 180 C 530 180, 530 87, 596 87" fill="none" stroke="#2c3766" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="res1" d="M 462 190 C 530 190, 530 190, 596 190" fill="none" stroke="#2c3766" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path id="res2" d="M 462 200 C 530 200, 530 293, 596 293" fill="none" stroke="#2c3766" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <circle class="ripple" cx="400" cy="190" r="62" fill="none" stroke="url(#ring)" stroke-width="2">
+    <animate attributeName="r" values="62;175" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0" keyTimes="0;0.2;1" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="ripple" cx="400" cy="190" r="62" fill="none" stroke="url(#ring)" stroke-width="2">
+    <animate attributeName="r" values="62;175" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0" keyTimes="0;0.2;1" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="ripple" cx="400" cy="190" r="62" fill="none" stroke="url(#ring)" stroke-width="2">
+    <animate attributeName="r" values="62;175" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0" keyTimes="0;0.2;1" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="400" cy="190" r="66" fill="#0e1530" stroke="url(#ring)" stroke-width="3"/>
+  <g clip-path="url(#above)"><circle cx="400" cy="196" r="44" fill="url(#sun)"><animate attributeName="r" values="40;48;40" dur="4.2s" repeatCount="indefinite"/></circle></g>
+  <g fill="#d9a8ff">
+    <rect x="352" y="201" width="96" height="2.5" rx="1.25"/>
+    <rect x="368" y="210" width="64" height="3" rx="1.5" opacity="0.8"/>
+    <rect x="378" y="220" width="44" height="3" rx="1.5" opacity="0.6"/>
+    <rect x="388" y="230" width="24" height="3" rx="1.5" opacity="0.4"/>
+  </g>
+  <text x="400" y="165" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="700" letter-spacing="5">LEYWN</text>
+  <g>
+    <rect x="28" y="56" width="176" height="62" rx="12" fill="#121a35" stroke="#2c3766"/>
+    <text x="116" y="83" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="600">Your client</text>
+    <text x="116" y="102" text-anchor="middle" fill="#9aa3c7" font-size="12" font-family="ui-monospace, Menlo, monospace">curl · SDK · browser</text>
+  </g>
+  <g>
+    <rect x="28" y="159" width="176" height="62" rx="12" fill="#121a35" stroke="#2c3766"/>
+    <text x="116" y="186" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="600">Your gateway</text>
+    <text x="116" y="205" text-anchor="middle" fill="#9aa3c7" font-size="12" font-family="ui-monospace, Menlo, monospace">proxy · mesh · LB</text>
+  </g>
+  <g>
+    <rect x="28" y="262" width="176" height="62" rx="12" fill="#121a35" stroke="#2c3766"/>
+    <text x="116" y="289" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="600">Your agent</text>
+    <text x="116" y="308" text-anchor="middle" fill="#9aa3c7" font-size="12" font-family="ui-monospace, Menlo, monospace">LLM · MCP · A2A</text>
+  </g>
+  <g>
+    <rect x="596" y="56" width="176" height="62" rx="12" fill="#121a35" stroke="#2c3766"/>
+    <text x="684" y="83" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="600">Echo &amp; status</text>
+    <text x="684" y="102" text-anchor="middle" fill="#9aa3c7" font-size="12" font-family="ui-monospace, Menlo, monospace">200 · 418 · 503</text>
+  </g>
+  <g>
+    <rect x="596" y="159" width="176" height="62" rx="12" fill="#121a35" stroke="#2c3766"/>
+    <text x="684" y="186" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="600">Mock REST APIs</text>
+    <text x="684" y="205" text-anchor="middle" fill="#9aa3c7" font-size="12" font-family="ui-monospace, Menlo, monospace">GET /mocks/…</text>
+  </g>
+  <g>
+    <rect x="596" y="262" width="176" height="62" rx="12" fill="#121a35" stroke="#2c3766"/>
+    <text x="684" y="289" text-anchor="middle" fill="#EDE7FF" font-size="15" font-weight="600">AI protocols</text>
+    <text x="684" y="308" text-anchor="middle" fill="#9aa3c7" font-size="12" font-family="ui-monospace, Menlo, monospace">SSE · JSON-RPC</text>
+  </g>
+  <circle class="packet" r="6" fill="#c084fc" opacity="0">
+    <animateMotion dur="4.2s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.4;1" calcMode="linear"><mpath href="#req0"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.36;0.42;1" dur="4.2s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="6" fill="#22D3EE" opacity="0">
+    <animateMotion dur="4.2s" begin="1.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.4;1" calcMode="linear"><mpath href="#res0"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.36;0.42;1" dur="4.2s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="6" fill="#c084fc" opacity="0">
+    <animateMotion dur="4.2s" begin="1.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.4;1" calcMode="linear"><mpath href="#req1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.36;0.42;1" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="6" fill="#22D3EE" opacity="0">
+    <animateMotion dur="4.2s" begin="3.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.4;1" calcMode="linear"><mpath href="#res1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.36;0.42;1" dur="4.2s" begin="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="6" fill="#c084fc" opacity="0">
+    <animateMotion dur="4.2s" begin="2.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.4;1" calcMode="linear"><mpath href="#req2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.36;0.42;1" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="6" fill="#22D3EE" opacity="0">
+    <animateMotion dur="4.2s" begin="4.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.4;1" calcMode="linear"><mpath href="#res2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.36;0.42;1" dur="4.2s" begin="4.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>

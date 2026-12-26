@@ -1,0 +1,28 @@
+{{ define "main" }}
+<div class="layout">
+  {{ partial "sidebar.html" . }}
+  <main id="main" class="content">
+    <p class="crumb">{{ .Params.group }}{{ with .Params.since }} <span class="badge">New in {{ . }}</span>{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    {{ .Content }}
+    {{- $pages := slice }}
+    {{- range $group := site.Params.groups }}
+      {{- range (where (where site.RegularPages "Section" "docs") "Params.group" $group).ByWeight }}
+        {{- $pages = $pages | append . }}
+      {{- end }}
+    {{- end }}
+    <nav class="pager" aria-label="Previous and next page">
+      {{- range $i, $p := $pages }}
+        {{- if eq $p.RelPermalink $.RelPermalink }}
+          {{- if gt $i 0 }}{{ with index $pages (sub $i 1) }}<a class="prev" href="{{ .RelPermalink }}">← {{ .LinkTitle }}</a>{{ end }}{{ end }}
+          {{- if lt (add $i 1) (len $pages) }}{{ with index $pages (add $i 1) }}<a class="next" href="{{ .RelPermalink }}">{{ .LinkTitle }} →</a>{{ end }}{{ end }}
+        {{- end }}
+      {{- end }}
+    </nav>
+  </main>
+  <aside class="toc" aria-label="On this page">
+    {{ if gt (len .Fragments.Headings) 0 }}<p>On this page</p>{{ .TableOfContents }}{{ end }}
+  </aside>
+</div>
+{{ end }}

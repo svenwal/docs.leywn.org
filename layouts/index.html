@@ -1,0 +1,18 @@
+{{ define "main" }}
+<main id="main">
+  <section class="hero">
+    <p class="eyebrow">Last Echo You Will Need</p>
+    <h1>One backend for every API demo and test</h1>
+    <p class="lead">Leywn echoes requests, enforces authentication, misbehaves on demand, serves mock REST APIs and speaks the common AI protocols. One small container, no database, no accounts.</p>
+    <p class="actions">
+      <a class="button" href="{{ "docs/getting-started/" | relURL }}">Get started</a>
+      <a class="button ghost" href="{{ "docs/" | relURL }}">Read the docs</a>
+    </p>
+    <div class="code"><pre><code>docker run -p 4000:4000 -p 4443:4443 svenwal/leywn</code></pre></div>
+    {{ partial "echo.svg.html" . | safeHTML }}
+  </section>
+  <section class="band">
+    {{ .Content }}
+  </section>
+</main>
+{{ end }}

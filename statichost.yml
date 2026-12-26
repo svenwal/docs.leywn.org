@@ -1,0 +1,4 @@
+# Build on statichost.eu — https://www.statichost.eu/docs/build-config/
+image: hugomods/hugo:exts-0.150.0
+command: hugo --minify
+public: public

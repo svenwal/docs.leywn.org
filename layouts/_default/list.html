@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="layout">
+  {{ partial "sidebar.html" . }}
+  <main id="main" class="content">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    {{- range $group := site.Params.groups }}
+      <h2>{{ $group }}</h2>
+      <div class="cards">
+        {{- range (where (where site.RegularPages "Section" "docs") "Params.group" $group).ByWeight }}
+          <a class="card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Description }}</span></a>
+        {{- end }}
+      </div>
+    {{- end }}
+  </main>
+</div>
+{{ end }}

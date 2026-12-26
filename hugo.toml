@@ -1,0 +1,23 @@
+baseURL = "https://docs.leywn.org/"
+locale = "en"
+title = "Leywn — Last Echo You Will Need"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "An all-in-one demo and test backend for APIs, AI protocols and HTTP services."
+  version = "1.2.0"
+  repo = "https://github.com/svenwal/leywn"
+  docsRepo = "https://github.com/svenwal/docs.leywn.org"
+  dockerHub = "https://hub.docker.com/r/svenwal/leywn"
+  live = "https://leywn.org"
+  # Sidebar sections, in order. A page picks one with `group` in its front matter.
+  groups = ["Start", "HTTP and APIs", "Mocking", "AI", "Tooling", "Operate"]
+
+[markup.highlight]
+  noClasses = false
+[markup.goldmark.renderer]
+  unsafe = false
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
